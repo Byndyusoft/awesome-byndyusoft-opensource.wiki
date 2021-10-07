@@ -1,4 +1,4 @@
-# Awesome list of Byndyusoft Open Source
+Awesome list of Byndyusoft Open Source
 
 - [[Node.js]]
 - [[Frontend]]
